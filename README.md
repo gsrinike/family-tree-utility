@@ -1,6 +1,6 @@
 # FamilyTreeUtility
 
-A React + Vite family tree application with a robust GEDCOM importer tested against the uploaded `KK Iyengar Family.ged` structure from MacFamilyTree / Synium FamilyTree.
+A React + Vite family tree application with a robust GEDCOM importer.
 
 ## Features
 
